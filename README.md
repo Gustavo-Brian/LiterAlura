@@ -2,9 +2,7 @@
 
 Search [Gutendex](https://gutendex.com/) by title or author, choose one book and keep a local PostgreSQL catalog. Search for the same book tomorrow and its Project Gutenberg ID still identifies a single record. You can browse saved books and authors while the API is unavailable.
 
-Gustavo Brian built this Portuguese-language CLI for the **Oracle Next Education (ONE)** challenge with Alura. The portfolio revision adds explicit selection, transactional imports and repeatable HTTP and database tests. It runs in a terminal and serves no web endpoints.
-
-### Try the duplicate check
+## Try the duplicate check
 
 With the [local fixture](#repeatable-demo) running, enter `1`, `Mar`, `1` twice, then `2`. On an empty catalog the key output is:
 
@@ -17,6 +15,10 @@ Livro já registrado.
 …
 #41 Mar Azul [pt] — 7 downloads
 ```
+
+## Project Background
+
+Originally developed by Gustavo Brian for Oracle Next Education (ONE), a program by Oracle and Alura, this Portuguese-language CLI was revisited in December 2026. The portfolio revision lets readers choose a search result before importing it, uses the Project Gutenberg ID to prevent duplicates and tests imports against PostgreSQL with a simulated Gutendex service.
 
 ## Run locally
 
